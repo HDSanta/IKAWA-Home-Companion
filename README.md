@@ -1,6 +1,10 @@
-# IKAWA Home Companion (unofficial)
+# RoastWeave — Home Roasting
 
-A native SwiftUI iPhone companion for the IKAWA Home coffee roaster. An independent, experimental community preview of a local-first, read-only workflow. It is not affiliated with, endorsed by, or supported by IKAWA.
+<img src="Screenshots/roastweave-brand.png" width="300" alt="RoastWeave home roasting logo, an angled interwoven coffee bean with amber center curves">
+
+An independent native SwiftUI iPhone companion for IKAWA Home coffee roasters (formerly IKAWA Home Companion). An experimental community preview of a local-first, read-only workflow. It is not affiliated with, endorsed by, or supported by IKAWA.
+
+**Branding preview:** RoastWeave is the new project identity. The public repository URL and current Build 17 source remain unchanged; older screenshots and source still display the original prototype name.
 
 ## What's in this preview
 
