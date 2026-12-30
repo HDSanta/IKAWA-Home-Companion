@@ -28,6 +28,12 @@ Actual iPhone simulator screenshots, using synthetic sample data (not live devic
 
 Light, Dark, and System appearance are selectable from the settings menu.
 
+### Upcoming Build 19 UI preview
+
+The updated Point Editor displays the exact cursor time, interpolated planned setpoint and raw airflow above the slider, with callouts tracking the vertical cursor. This screenshot uses a fictional recipe, not measured roast data. This newer interface has been tested locally and is not included in the current public Build 17 source release.
+
+<img src="Screenshots/build19-planned-cursor-synthetic.png" width="360" alt="Upcoming Build 19 synthetic recipe: continuous cursor, temperature and airflow callouts above the slider">
+
 ## Hardware and safety
 
 This app cannot start, stop or modify a roast, send a recipe, adjust heat/fan, or change firmware. It only sends a narrow allowlist of read-only query messages. The read-only monitor was tested in a supervised roast on one IKAWA Home 100g v4 unit; 50g compatibility and other hardware/firmware variants have not been verified. No IKAWA Pro compatibility claim. Use the official roaster operating instructions, a verified recipe and appropriate batch. Remain with your roaster. Physical controls remain the only means of starting or stopping roasting. Do not intentionally interrupt a hot roast. Bluetooth background polling on iOS is best effort, not a guaranteed live connection. Review the latest status and export data before replacing the checkpoint.
