@@ -20,7 +20,13 @@ Actual iPhone simulator screenshots, using synthetic sample data (not live devic
 | --- | --- | --- |
 | <img src="Screenshots/roast-dashboard-synthetic.png" width="240" alt="Synthetic roast dashboard"> | <img src="Screenshots/expanded-roast-graph-synthetic.png" width="240" alt="Expanded synthetic inlet and target curve"> | <img src="Screenshots/temperature-draft.png" width="240" alt="Offline temperature draft"> |
 
-[Light catalog](Screenshots/library-light.png) · [Dark catalog](Screenshots/library-dark.png)
+### Light and dark appearance
+
+| Latte & Cocoa (light) | Charcoal & Amber (dark) |
+| --- | --- |
+| <img src="Screenshots/library-light.png" width="280" alt="Native profile library in light mode"> | <img src="Screenshots/library-dark.png" width="280" alt="Native profile library in dark mode"> |
+
+Light, Dark, and System appearance are selectable from the settings menu.
 
 ## Hardware and safety
 
