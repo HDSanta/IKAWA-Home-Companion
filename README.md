@@ -28,11 +28,11 @@ Actual iPhone simulator screenshots, using synthetic sample data (not live devic
 
 Light, Dark, and System appearance are selectable from the settings menu.
 
-### Upcoming Build 19 UI preview
+### Point Editor Dashboard — Build 20 preview
 
-The updated Point Editor displays the exact cursor time, interpolated planned setpoint and raw airflow above the slider, with callouts tracking the vertical cursor. This screenshot uses a fictional recipe, not measured roast data. This newer interface has been tested locally and is not included in the current public Build 17 source release.
+The updated dashboard keeps the continuously changing planned temperature and raw fan readouts fixed above their respective graphs, clear of the curves. A single slider below both graphs moves the synchronized vertical cursor while displaying elapsed time. The screenshot uses a fictional demonstration recipe, not a real roast or recommended settings. This privately tested Build 20 interface is not yet included in the current public Build 17 source release.
 
-<img src="Screenshots/build19-planned-cursor-synthetic.png" width="360" alt="Upcoming Build 19 synthetic recipe: continuous cursor, temperature and airflow callouts above the slider">
+<img src="Screenshots/build20-point-editor-dashboard-synthetic.png" width="360" alt="Build 20 Point Editor Dashboard with fixed temperature and fan readouts, synchronized graph cursor and a single slider beneath both graphs">
 
 ## Hardware and safety
 
