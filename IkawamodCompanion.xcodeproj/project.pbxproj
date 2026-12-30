@@ -1,0 +1,52 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  A00000000000000000000001 = { isa = PBXProject; attributes = { LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; TargetAttributes = { A00000000000000000000002 = { CreatedOnToolsVersion = 27.3; }; }; }; buildConfigurationList = A0000000000000000000000A; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = A00000000000000000000003; productRefGroup = A00000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000002,B00000000000000000000001); };
+  A00000000000000000000002 = { isa = PBXNativeTarget; buildConfigurationList = A0000000000000000000000B; buildPhases = (A00000000000000000000005,A00000000000000000000006,A00000000000000000000007); buildRules = (); dependencies = (); name = IkawamodCompanion; productName = IkawamodCompanion; productReference = A00000000000000000000009; productType = "com.apple.product-type.application"; };
+  A00000000000000000000003 = { isa = PBXGroup; children = (A00000000000000000000008,A00000000000000000000011,A00000000000000000000012,C00000000000000000000001,C00000000000000000000002,C00000000000000000000005,D00000000000000000000001,E00000000000000000000001,E00000000000000000000003,B00000000000000000000002,A00000000000000000000004); sourceTree = "<group>"; };
+  A00000000000000000000004 = { isa = PBXGroup; children = (A00000000000000000000009,B00000000000000000000003); name = Products; sourceTree = "<group>"; };
+  A00000000000000000000005 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A0000000000000000000000C,A00000000000000000000013,A00000000000000000000014,C00000000000000000000003,C00000000000000000000004,C00000000000000000000006,D00000000000000000000002,E00000000000000000000002,E00000000000000000000004); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000006 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000007 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000008 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IkawamodCompanion.swift; sourceTree = "<group>"; };
+  A00000000000000000000009 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IkawamodCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  A00000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IKAWAProtocol.swift; sourceTree = "<group>"; };
+  A00000000000000000000012 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IKAWABluetooth.swift; sourceTree = "<group>"; };
+  A00000000000000000000013 = { isa = PBXBuildFile; fileRef = A00000000000000000000011; };
+  A00000000000000000000014 = { isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+  A0000000000000000000000A = { isa = XCConfigurationList; buildConfigurations = (A0000000000000000000000D,A0000000000000000000000E); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A0000000000000000000000B = { isa = XCConfigurationList; buildConfigurations = (A0000000000000000000000F,A00000000000000000000010); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A0000000000000000000000C = { isa = PBXBuildFile; fileRef = A00000000000000000000008; };
+  A0000000000000000000000D = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; };
+  A0000000000000000000000E = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; };
+  A0000000000000000000000F = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = MonitorInfo.plist; INFOPLIST_KEY_CFBundleDisplayName = "Ikawamod Preview"; INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connect to your IKAWA Home roaster for read-only diagnostics and profile inspection."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 0.1; CURRENT_PROJECT_VERSION = 17; PRODUCT_BUNDLE_IDENTIFIER = org.example.ikawahomecompanion; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; };
+  A00000000000000000000010 = { isa = XCBuildConfiguration; name = Release; buildSettings = { CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = MonitorInfo.plist; INFOPLIST_KEY_CFBundleDisplayName = "Ikawamod Preview"; INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connect to your IKAWA Home roaster for read-only diagnostics and profile inspection."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 0.1; CURRENT_PROJECT_VERSION = 17; PRODUCT_BUNDLE_IDENTIFIER = org.example.ikawahomecompanion; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; };
+
+  C00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineLibrary.swift; sourceTree = "<group>";};
+  C00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineLibraryViews.swift; sourceTree = "<group>";};
+  C00000000000000000000003 = {isa = PBXBuildFile; fileRef = C00000000000000000000001;};
+  C00000000000000000000004 = {isa = PBXBuildFile; fileRef = C00000000000000000000002;};
+  C00000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadOnlyProfileChart.swift; sourceTree = "<group>";};
+  C00000000000000000000006 = {isa = PBXBuildFile; fileRef = C00000000000000000000005;};
+  D00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>";};
+  D00000000000000000000002 = {isa = PBXBuildFile; fileRef = D00000000000000000000001;};
+  E00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDraft.swift; sourceTree = "<group>";};
+  E00000000000000000000002 = {isa = PBXBuildFile; fileRef = E00000000000000000000001;};
+  E00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDraftEditor.swift; sourceTree = "<group>";};
+  E00000000000000000000004 = {isa = PBXBuildFile; fileRef = E00000000000000000000003;};
+  B00000000000000000000001 = {isa = PBXNativeTarget; buildConfigurationList = B00000000000000000000007; buildPhases = (B00000000000000000000005); buildRules = (); dependencies = (B0000000000000000000000C); name = IkawamodCompanionUITests; productName = IkawamodCompanionUITests; productReference = B00000000000000000000003; productType = "com.apple.product-type.bundle.ui-testing";};
+  B00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/CompanionUITests.swift; sourceTree = "<group>"; };
+  B00000000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IkawamodCompanionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+  B00000000000000000000004 = {isa = PBXBuildFile; fileRef = B00000000000000000000002;};
+  B00000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000004); runOnlyForDeploymentPostprocessing = 0;};
+  B00000000000000000000007 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000008,B00000000000000000000009); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;};
+  B00000000000000000000008 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.example.ikawahomecompanion.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = IkawamodCompanion; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = "";};};
+  B00000000000000000000009 = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.example.ikawahomecompanion.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = IkawamodCompanion; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = "";};};
+  B0000000000000000000000B = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = A00000000000000000000002; remoteInfo = IkawamodCompanion;};
+  B0000000000000000000000C = {isa = PBXTargetDependency; target = A00000000000000000000002; targetProxy = B0000000000000000000000B;};
+ };
+ rootObject = A00000000000000000000001;
+}

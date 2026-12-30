@@ -1,0 +1,23 @@
+Build/
+DeviceBuild/
+Preview/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+Evidence/
+
+BuildArtifacts/
+
+# Local-only material
+DerivedData/
+*.xcarchive
+*.ipa
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+.env*
+*.csv
+*.xcresult
+*.xcuserdata/
